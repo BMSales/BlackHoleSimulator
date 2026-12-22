@@ -35,6 +35,7 @@
         libXcursor
         libXi
         libXxf86vm
+        libxkbcommon
 
         vulkan-volk
         vulkan-tools
@@ -48,7 +49,7 @@
       shellHook = with pkgs; ''
         echo "Welcome to my Vulkan Shell"
         echo "vulkan loader: ${vulkan-loader}"
-        echo "vulkan headers: $vulkan-headers}"
+        echo "vulkan headers: ${vulkan-headers}"
         echo "validation layer: ${vulkan-validation-layers}"
         echo "tools: ${vulkan-tools}"
         echo "tools-lunarg: ${vulkan-tools-lunarg}"
