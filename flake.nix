@@ -37,6 +37,8 @@
         libXxf86vm
         libxkbcommon
 
+        wayland
+
         vulkan-volk
         vulkan-tools
         vulkan-loader
